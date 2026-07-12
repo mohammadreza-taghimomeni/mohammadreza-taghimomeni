@@ -1,18 +1,16 @@
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=3B82F6&center=true&vCenter=true&width=700&lines=Senior+Frontend+Engineer+(8%2B+Years);React+%7C+Vue.js+%7C+TypeScript+%7C+Next.js;Architecting+Scalable+%26+High-Perf+Systems;Open+to+Relocation+to+Germany+(DE)+%26+Netherlands+(NL)" alt="Typing SVG" />
-  
-  <h1 align="center">Hi, I'm Reza Momeni 👋</h1>
-  
-  <p align="center">
-    <b>Senior Frontend Engineer</b> specialized in building enterprise-grade applications.
-    <br/>
-    Focused on <b>Performance</b>, <b>Clean Architecture</b>, and <b>Scalability</b>.
-  </p>
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=3B82F6&center=true&vCenter=true&width=700&lines=Senior+Frontend+Engineer+(8%2B+Years);React+%7C+Vue.js+%7C+TypeScript+%7C+Next.js;Architecting+Scalable+%26+High-Perf+Systems;Open+to+Relocation+%E2%80%94+Germany+(DE)+%26+Netherlands+(NL)" alt="Typing SVG" />
 
+  <h1 align="center">Hi, I'm Reza Momeni 👋</h1>
+
+  <p align="center">
+    <b>Senior Frontend Engineer</b> with 8+ years building enterprise-grade React, Next.js &amp; Vue.js applications.
+    <br/>
+    Focused on <b>performance</b>, <b>micro-frontend architecture</b>, and <b>scalable systems</b>.
+  </p>
   <p align="center">
     <img src="https://img.shields.io/badge/Relocation-Ready_for_Germany_%26_Netherlands-success?style=for-the-badge&logo=google-maps&logoColor=white&color=2ea44f" />
   </p>
-
   <p align="center">
     <a href="https://www.linkedin.com/in/rezamomeni-dev/" target="_blank">
       <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
@@ -30,38 +28,38 @@
 
 ### 🚀 About Me
 
-I am a **Senior Frontend Engineer** with **8+ years of experience** bridging the gap between complex backend logic and seamless user interfaces. I don't just write code; I build maintainable systems that scale.
+Senior Frontend Engineer with **8+ years** turning complex product requirements into fast, maintainable interfaces — not just shipping features, but building systems that scale with the team.
 
-- 🔭 Currently architecting **AI-driven messaging & planning tools** at **Nexus**.
-- ⚛️ Deep expertise in **React ecosystem**, **Vue.js**, **Micro-Frontends**, and **Modern State Management**.
-- ⚡ **Performance Obsessed:** I optimize Core Web Vitals, bundle sizes, and render cycles.
+- 🔭 Currently leading frontend architecture for an **enterprise messaging & productivity platform** (100,000+ active users) at **Nexus**.
+- ⚛️ Deep expertise in the **React ecosystem**, **Vue.js**, **Micro-Frontends (Module Federation)**, and modern state management (Zustand, React Query).
+- ⚡ **Performance-focused:** Core Web Vitals, bundle auditing, offline-first architecture, real-time (WebSocket) systems.
+- 🧪 Built out **Playwright E2E testing** and **25+ CI/CD pipelines** from scratch, cutting build failures 60%.
 - 🌍 **Goal:** Relocating to **Germany (DE)** or **Netherlands (NL)** to join a high-impact product team.
 
 ---
 
 ### 🛠️ Tech Stack & Arsenal
 
-I use the best tools for the job. Here is my full arsenal:
-
-| Category          | Technologies                                                                                                    |
-| :---------------- | :-------------------------------------------------------------------------------------------------------------- |
-| **Languages**     | <img src="https://skillicons.dev/icons?i=ts,js,html,css,sass" height="30"/>                                     |
-| **Frameworks**    | <img src="https://skillicons.dev/icons?i=react,vue,nextjs,angular,electron,redux,jquery" height="30"/>          |
-| **State & Tools** | <img src="https://skillicons.dev/icons?i=redux,jquery,vite,webpack" height="30"/>                               |
-| **UI & Design**   | <img src="https://skillicons.dev/icons?i=tailwind,materialui,styledcomponents,bootstrap,figma" height="30"/>    |
-| **Testing**       | <img src="https://skillicons.dev/icons?i=jest,vitest" height="30"/>                                             |
-| **DevOps**        | <img src="https://skillicons.dev/icons?i=git,github,githubactions,docker,azure,sentry,linux,bash" height="30"/> |
-| **Backend**       | <img src="https://skillicons.dev/icons?i=mysql,postgres,graphql,nodejs" height="30"/>                           |
+| Category            | Technologies                                                                                                     |
+| :------------------- | :---------------------------------------------------------------------------------------------------------------- |
+| **Languages**         | <img src="https://skillicons.dev/icons?i=ts,js,html,css,sass" height="30"/>                                       |
+| **Frameworks**        | <img src="https://skillicons.dev/icons?i=react,vue,nextjs,angular,redux" height="30"/>                            |
+| **State & Build**     | <img src="https://skillicons.dev/icons?i=vite,webpack" height="30"/>                                              |
+| **UI & Design**       | <img src="https://skillicons.dev/icons?i=tailwind,materialui,styledcomponents,bootstrap,figma" height="30"/>      |
+| **Testing**           | <img src="https://skillicons.dev/icons?i=jest,vitest" height="30"/>                                               |
+| **DevOps**            | <img src="https://skillicons.dev/icons?i=git,github,githubactions,docker,azure,sentry,linux,bash" height="30"/>   |
+| **APIs & Data**       | <img src="https://skillicons.dev/icons?i=graphql" height="30"/>  REST · WebSocket · Mapbox GL JS · Leaflet        |
 
 ---
 
 ### 💼 Key Achievements (Impact Metrics)
 
-| Company       | Role            | 🏆 Key Impact & Results                                                                                                                                                                                                    |
-| :------------ | :-------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Nexus**     | Senior Frontend | • **Reduced time-to-decision by 40%** via optimized UI/UX workflows.<br>• **Decreased internal emails by 60%** by architecting a real-time chat app.<br>• Mentored **8+ engineers** & established **25+ CI/CD pipelines**. |
-| **LandLogic** | Senior Frontend | • Rendered **2,000+ geospatial layers** with Mapbox GL (60FPS).<br>• Achieved **100% accuracy** in dynamic reporting for Canadian municipalities.                                                                          |
-| **Kasra**     | Frontend Dev    | • Improved initial load time by **25%** via Lazy Loading & Code Splitting.<br>• Increased feature engagement by **30%** by launching a GEO-fence module.                                                                   |
+| Company | Role | 🏆 Key Impact & Results |
+| :--- | :--- | :--- |
+| **Nexus**<br/><sub>Enterprise Communication Platform</sub> | Senior Frontend Engineer & Tech Lead | • **Reduced data-fetch latency 40%** via offline-first architecture (Zustand, React Query, IndexedDB).<br/>• **Cut internal email volume 60%** in 6 months by shipping a real-time ticketing/chat system.<br/>• **Mentored 20+ engineers**, established **25+ CI/CD pipelines**, and cut build failures 60%. |
+| **Alkafeel ERP Ecosystem**<br/><sub>Iraq, Remote</sub> | Senior Frontend Developer | • Deployed a **Vue.js Module Federation** architecture, letting **5+ independent teams** ship without cross-team coordination.<br/>• Delivered HR automation modules that improved process efficiency **40%**. |
+| **Land Logic AI**<br/><sub>Geospatial SaaS, Canada (Contract)</sub> | Frontend Developer | • Rendered **10,000+ simultaneous map layers** in Mapbox GL JS with custom performance optimizations — cited by the client as a key technical win.<br/>• Built a reporting engine generating **150+ page** geospatial reports from real-time data feeds. |
+| **Kasra**<br/><sub>Workforce-Management SaaS</sub> | Frontend Developer | • Improved initial load time **25%**, reaching Core Web Vitals "Green" via code-splitting.<br/>• Drove a **30% increase** in adoption of location-aware features via a GEO-fence module (Leaflet/Mapbox). |
 
 ---
 
@@ -80,7 +78,7 @@ I use the best tools for the job. Here is my full arsenal:
 
 ### 📬 Connect with me
 
-I am available for interviews and can start the visa process immediately.
+Available for interviews — can start the visa process immediately.
 
 <p align="center">
   <a href="https://www.linkedin.com/in/rezamomeni-dev/">
