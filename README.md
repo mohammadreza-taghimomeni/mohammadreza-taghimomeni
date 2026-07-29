@@ -30,7 +30,7 @@
 
 Senior Frontend Engineer with **8+ years** turning complex product requirements into fast, maintainable interfaces — not just shipping features, but building systems that scale with the team.
 
-- 🔭 Currently leading frontend architecture for an **enterprise messaging & productivity platform** (100,000+ active users) at **Nexus**.
+- 🔭 Currently leading frontend architecture for an **enterprise messaging & productivity platform** (30,000+ active users) at **Nexus**.
 - ⚛️ Deep expertise in the **React ecosystem**, **Vue.js**, **Micro-Frontends (Module Federation)**, and modern state management (Zustand, React Query).
 - ⚡ **Performance-focused:** Core Web Vitals, bundle auditing, offline-first architecture, real-time (WebSocket) systems.
 - 🧪 Built out **Playwright E2E testing** and **25+ CI/CD pipelines** from scratch, cutting build failures 60%.
@@ -56,7 +56,7 @@ Senior Frontend Engineer with **8+ years** turning complex product requirements 
 
 | Company | Role | 🏆 Key Impact & Results |
 | :--- | :--- | :--- |
-| **Nexus**<br/><sub>Enterprise Communication Platform</sub> | Senior Frontend Engineer & Tech Lead | • **Reduced data-fetch latency 40%** via offline-first architecture (Zustand, React Query, IndexedDB).<br/>• **Cut internal email volume 60%** in 6 months by shipping a real-time ticketing/chat system.<br/>• **Mentored 20+ engineers**, established **25+ CI/CD pipelines**, and cut build failures 60%. |
+| **Nexus**<br/><sub>Enterprise Communication Platform</sub> | Senior Frontend Engineer & Tech Lead | • **Reduced data-fetch latency 40%** via offline-first architecture (Zustand, React Query, IndexedDB).<br/>• **Cut internal email volume 60%** in 6 months by shipping a real-time ticketing/chat system.<br/>• **Mentored 15+ engineers**, established **25+ CI/CD pipelines**, and cut build failures 60%. |
 | **Alkafeel ERP Ecosystem**<br/><sub>Iraq, Remote</sub> | Senior Frontend Developer | • Deployed a **Vue.js Module Federation** architecture, letting **5+ independent teams** ship without cross-team coordination.<br/>• Delivered HR automation modules that improved process efficiency **40%**. |
 | **Land Logic AI**<br/><sub>Geospatial SaaS, Canada (Contract)</sub> | Frontend Developer | • Rendered **10,000+ simultaneous map layers** in Mapbox GL JS with custom performance optimizations — cited by the client as a key technical win.<br/>• Built a reporting engine generating **150+ page** geospatial reports from real-time data feeds. |
 | **Kasra**<br/><sub>Workforce-Management SaaS</sub> | Frontend Developer | • Improved initial load time **25%**, reaching Core Web Vitals "Green" via code-splitting.<br/>• Drove a **30% increase** in adoption of location-aware features via a GEO-fence module (Leaflet/Mapbox). |
