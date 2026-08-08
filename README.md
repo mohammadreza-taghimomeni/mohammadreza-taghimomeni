@@ -15,7 +15,7 @@
     <a href="https://www.linkedin.com/in/rezamomeni-dev/" target="_blank">
       <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
     </a>
-    <a href="mailto:mrm.tm95@gmail.com">
+    <a href="mailto:reza.t.momeni@outlook.com">
       <img src="https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
     </a>
     <a href="https://rezamomeni.vercel.app/" target="_blank">
@@ -84,7 +84,7 @@ Available for interviews — can start the visa process immediately.
   <a href="https://www.linkedin.com/in/rezamomeni-dev/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" />
   </a>
-  <a href="mailto:mrm.tm95@gmail.com">
+  <a href="mailto:reza.t.momeni@outlook.com">
     <img src="https://img.shields.io/badge/Email-Send_Message-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </p>
